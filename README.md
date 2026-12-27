@@ -1,63 +1,32 @@
-![Header](/img/github-header-banner.png)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aldrvk&label=Profile%20views&color=0e75b6&style=flat" alt="aldrvk" /> </p>
-<h3 align="center">Information Technology student at Universitas Sumatera Utara, Machine Learning track</h3>
+![Aldrik Noel Sianipar, Information Technology student at Universitas Sumatera Utara, Machine Learning track](/img/banner.png)
 
-- I'm currently studying at **Universitas Sumatera Utara**, based in **Medan**
+I build web and mobile apps that turn a manual process into something people can track: stock and accounting, licence approvals, repair reports. I'm now adding Machine Learning to that.
 
-- I'm currently learning **Machine Learning and web development**
+**Looking for an internship in Medan from January 2027.** Software or data work suits me best.
 
-- I'm looking for an **internship in Medan from January 2027**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aldriknoelsianipar) [![Email](https://img.shields.io/badge/Email-11213A?style=for-the-badge)](mailto:aldriknoelsianipar@gmail.com)
 
-- You can reach me at **aldriknoel@students.usu.ac.id**
+## Selected work
 
-- Fun fact: **I love to explore new things and I play music too**
+| Project | What I built |
+| :-- | :-- |
+| **[ERP ARAMU](https://github.com/aldrvk/aramu-erp)**<br>ERP for a drink company<br>Team of two | Sales orders through customer payments, purchase orders with manager approval, and the stock and general ledgers. 185 automated tests pass across the project. Runs on simulated data.<br><br>`Laravel` `React` `TypeScript` `MySQL` |
+| **[IMI Sumut Licensing](https://github.com/aldrvk/webIMI)**<br>Racing licence applications<br>Team of five | Racer, staff and management pages, PDF and Excel reports, and the MySQL procedures and views behind them.<br><br>`Laravel` `MySQL` `Tailwind CSS` |
+| **[SiFasilitas](https://github.com/wirahrpratama/tugas_besar_pemrograman_mobile)**<br>Campus repair reports<br>Team of six | The report flow: scan the room's QR code, take a photo, fill in the form, send.<br><br>`Flutter` `Firebase` |
+| **[VenusSpace](https://github.com/aldrvk/VenusSpace)**<br>Booking for five services<br>Team of five | Order tracking and history, the admin report page, and employee management.<br><br>`Laravel` `React` `TypeScript` |
 
-<h3 align="left">Selected work:</h3>
+## Tools
 
-- [aramu-erp](https://github.com/aldrvk/aramu-erp): team ERP for a drink company, simulated data. I built sales orders through customer payments, purchase orders with manager approval, and the stock and general ledgers.
-
-- [webIMI](https://github.com/aldrvk/webIMI): racing licence applications for IMI Sumatera Utara, team of five. I worked on the racer, staff and management pages.
-
-- [SiFasilitas](https://github.com/wirahrpratama/tugas_besar_pemrograman_mobile): campus facility reports, team of six. I built the report flow with QR scanning and photo capture.
-
-<h3 align="left">Connect with me:</h3>
-
-<a href="https://instagram.com/aldrvk" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="aldrvk"/></a> <a href="https://linkedin.com/in/aldriknoelsianipar" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="aldrvk"/></a>
-
-<h3 align="left">Languages and Tools:</h3>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="firebase logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
-</div>
-
-### My GitHub Stats:
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aldrvk&theme=dark" />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="36" alt="Laravel" title="Laravel" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="36" alt="PHP" title="PHP" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="36" alt="Flutter" title="Flutter" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="36" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aldrvk&theme=dark&hide_border=true"  />
-   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aldrvk&hide=TeX,OpenEdge%20ABL&layout=compact&show_icons=true&theme=dark&count_private=true" alt="aldrvk" width="420"/>
-</p>
-
-### Contributions:
-<img src="https://raw.githubusercontent.com/aldrvk/aldrvk/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/aldrvk/aldrvk/output/snake.svg" width="100%" alt="GitHub contribution graph" />
