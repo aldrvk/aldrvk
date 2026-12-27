@@ -8,7 +8,7 @@
 
 - I'm looking for an **internship in Medan from January 2027**
 
-- You can reach me at **aldriknoelsianipar@gmail.com**
+- You can reach me at **aldriknoel@students.usu.ac.id**
 
 - Fun fact: **I love to explore new things and I play music too**
 
